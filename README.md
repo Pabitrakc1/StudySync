@@ -17,15 +17,13 @@ Tools: Git, GitHub, VS Code
 
 🚀 Getting Started
 🔧 Installation
-
 Clone the repository
-
 git clone https://github.com/Pabitrakc1/StudySync
 
 
 Navigate into the project folder
-
 cd folderName
-
-
 Open index.html in your browser (or use VS Code Live Server).
+
+🌐 Live Demo:
+Click here: (https://pabitrakc1.github.io/StudySync/)
